@@ -87,7 +87,7 @@ command : faas-cli up -f ./openfaasjavapoc-fn.yml
 
 # Output Screen:
 
-1. 
+1. Input provided : "Societe Generale"
 ![image](https://user-images.githubusercontent.com/65301458/226160189-ee180c95-018f-4b46-883e-f5c6118a5983.png)
 
 2.
