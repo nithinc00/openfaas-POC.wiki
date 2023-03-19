@@ -9,47 +9,47 @@ command: `curl -sSL https://get.arkade.dev/ | sh`
 # Step 2 : Install openfaas using arkade
 command : `arkade install openfaas`
 
-Release "openfaas" does not exist. Installing it now.
-NAME: openfaas
-LAST DEPLOYED: Sun Mar 19 11:22:34 2023
-NAMESPACE: openfaas
-STATUS: deployed
-REVISION: 1
-TEST SUITE: None
-NOTES:
-To verify that openfaas has started, run:
-kubectl -n openfaas get deployments -l "release=openfaas, app=openfaas"
+> Release "openfaas" does not exist. Installing it now.
+> NAME: openfaas
+> LAST DEPLOYED: Sun Mar 19 11:22:34 2023
+> NAMESPACE: openfaas
+> STATUS: deployed
+> REVISION: 1
+> TEST SUITE: None
+> NOTES:
+> To verify that openfaas has started, run:
+> kubectl -n openfaas get deployments -l "release=openfaas, app=openfaas"
 
-To retrieve the admin password, run:
-echo $(kubectl -n openfaas get secret basic-auth -o jsonpath="{.data.basic-auth-password}" | base64 --decode)
+> To retrieve the admin password, run:
+> echo $(kubectl -n openfaas get secret basic-auth -o jsonpath="{.data.basic-auth-password}" | base64 --decode)
 
-OpenFaaS has been installed.
+> OpenFaaS has been installed.
 
-Get the faas-cli
-curl -SLsf https://cli.openfaas.com | sudo sh
+> Get the faas-cli
+> curl -SLsf https://cli.openfaas.com | sudo sh
 
-Forward the gateway to your machine
-kubectl rollout status -n openfaas deploy/gateway
-kubectl port-forward -n openfaas svc/gateway 8080:8080 &
+> Forward the gateway to your machine
+> kubectl rollout status -n openfaas deploy/gateway
+> kubectl port-forward -n openfaas svc/gateway 8080:8080 &
 
-If basic auth is enabled, you can now log into your gateway:
-PASSWORD=$(kubectl get secret -n openfaas basic-auth -o jsonpath="{.data.basic-auth-password}" | base64 --decode; echo)
-echo -n $PASSWORD | faas-cli login --username admin --password-stdin
+> If basic auth is enabled, you can now log into your gateway:
+> PASSWORD=$(kubectl get secret -n openfaas basic-auth -o jsonpath="{.data.basic-auth-password}" | base64 --decode; echo)
+> echo -n $PASSWORD | faas-cli login --username admin --password-stdin
 
-faas-cli store deploy figlet
-faas-cli list
+> faas-cli store deploy figlet
+> faas-cli list
 
-For Raspberry Pi
-faas-cli store list \
- --platform armhf
+> For Raspberry Pi
+> faas-cli store list \
+>  --platform armhf
 
-faas-cli store deploy figlet \
- --platform armhf
+> faas-cli store deploy figlet \
+>  --platform armhf
 
- Find out more at:
- https://github.com/openfaas/faas
+>  Find out more at:
+>  https://github.com/openfaas/faas
 
-≡ƒÉ│ arkade needs your support: https://github.com/sponsors/alexellis
+> ≡ƒÉ│ arkade needs your support: https://github.com/sponsors/alexellis
 
 # Step 3: Verify openfaas installation
 command: kubectl -n openfaas get deployments -l "release=openfaas, app=openfaas"
@@ -87,9 +87,8 @@ command : faas-cli up -f ./openfaasjavapoc-fn.yml
 
 # Output Screen:
 
-1. Input provided : "Societe Generale"
+1. Input provided : "SocieteGenerale"
 ![image](https://user-images.githubusercontent.com/65301458/226160189-ee180c95-018f-4b46-883e-f5c6118a5983.png)
-
-2.
+2. Invalid input
 ![image](https://user-images.githubusercontent.com/65301458/226160280-b0d44a5b-bc1b-4bf5-9ece-192453aeeb23.png)
 
