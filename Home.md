@@ -1,6 +1,6 @@
-# =======================================================================
-# = Welcome to the OpenFaas-POC wiki!                                   =
-# =======================================================================
+# =====================================
+#  Welcome to the OpenFaas-POC wiki!   
+# =====================================
 
 **For the windows setup please follow the below steps**
 **(Use git Bash to run all the commands)**
