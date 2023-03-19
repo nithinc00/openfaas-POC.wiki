@@ -1,13 +1,14 @@
-Welcome to the openfaas-POC wiki!
+##Welcome to the openfaas-POC wiki!
 
 
-Step 1
-Install Arkade
-command: 
+#Step 1
+#Install Arkade
+command: curl -sSL https://get.arkade.dev/ | sh
 
-step 2 install openfaas using arkade
+#step 2 
+#install openfaas using arkade
 command : arkade install openfaas
-{
+`
 Release "openfaas" does not exist. Installing it now.
 NAME: openfaas
 LAST DEPLOYED: Sun Mar 19 11:22:34 2023
@@ -52,4 +53,4 @@ faas-cli store deploy figlet \
 # https://github.com/openfaas/faas
 
 ≡ƒÉ│ arkade needs your support: https://github.com/sponsors/alexellis
-}
+`
