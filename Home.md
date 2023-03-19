@@ -51,21 +51,21 @@ command : `arkade install openfaas`
 
 > ≡ƒÉ│ arkade needs your support: https://github.com/sponsors/alexellis
 
-# Step 3: Verify openfaas installation
+## Step 3: Verify openfaas installation
 command: `kubectl -n openfaas get deployments -l "release=openfaas, app=openfaas"`
 
 ![image](https://user-images.githubusercontent.com/65301458/226156562-cd39f49e-b777-435b-9526-fbe5b0f061ad.png)
 
-# Step 4 : To retrieve the admin password, run:
+## Step 4 : To retrieve the admin password, run:
 command: `echo $(kubectl -n openfaas get secret basic-auth -o jsonpath="{.data.basic-auth-password}" | base64 --decode)`
 
-# Step 5 : Get the faas-cli
+## Step 5 : Get the faas-cli
 command: `curl -SLsf https://cli.openfaas.com | sh`
 
 ![image](https://user-images.githubusercontent.com/65301458/226156918-6d0c8a10-8cb7-45cc-a0a9-0900069dad07.png)
 
 
-# Step 6 : Forward the gateway to your machine
+## Step 6 : Forward the gateway to your machine
 `kubectl rollout status -n openfaas deploy/gateway`
 
 `kubectl port-forward -n openfaas svc/gateway 8080:8080 &`
@@ -73,24 +73,24 @@ command: `curl -SLsf https://cli.openfaas.com | sh`
 ![image](https://user-images.githubusercontent.com/65301458/226157426-3dd3f3b4-31cc-4fb3-8664-443642d11e6d.png)
 
 
-# Step 7: List of OpenFaas tepmplates in the store
+## Step 7: List of OpenFaas tepmplates in the store
 command : `faas-cli template store list`
  
-# Step 8: Create a new function with lang type Java11
+## Step 8: Create a new function with lang type Java11
 command : `faas-cli new openfaasjavapoc-fn --lang java11`
 
-# Step 9 : Login to your openfaas instance via faas-cli
+## Step 9 : Login to your openfaas instance via faas-cli
 command: `faas-cli login -u <user> --password-stdin`
 
-# Step 10 : Build, push(to docker registry) and deploy your function
+## Step 10 : Build, push(to docker registry) and deploy your function
 command : `faas-cli up -f ./openfaasjavapoc-fn.yml`
 
 ![image](https://user-images.githubusercontent.com/65301458/226157444-7342f8b4-caf3-49e3-bd4e-4f256423e3e1.png)
 
-# Your OpenFaas UI should look like this after the above step
+## Your OpenFaas UI should look like this after the above step
 ![image](https://user-images.githubusercontent.com/65301458/226159659-98273bee-fae5-485d-9c8a-4b4d6af29e00.png)
 
-# Output Screen:
+## Output Screen:
 
 1. Input provided : "SocieteGenerale"
 
