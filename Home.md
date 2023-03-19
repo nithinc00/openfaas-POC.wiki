@@ -86,3 +86,5 @@ command: faas-cli login -u <user> --password-stdin
 command : faas-cli up -f ./openfaasjavapoc-fn.yml
 ![image](https://user-images.githubusercontent.com/65301458/226157444-7342f8b4-caf3-49e3-bd4e-4f256423e3e1.png)
 
+# Your OpenFaas UI should look like this after the above step
+![image](https://user-images.githubusercontent.com/65301458/226158168-23615eef-995e-4e42-b3b7-4ada4ee49e82.png)
