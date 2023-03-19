@@ -89,6 +89,6 @@ command : `faas-cli up -f ./openfaasjavapoc-fn.yml`
 
 1. Input provided : "SocieteGenerale"
 ![image](https://user-images.githubusercontent.com/65301458/226160189-ee180c95-018f-4b46-883e-f5c6118a5983.png)
-2. Invalid input
+2. Invalid input1. 
 ![image](https://user-images.githubusercontent.com/65301458/226160280-b0d44a5b-bc1b-4bf5-9ece-192453aeeb23.png)
 
