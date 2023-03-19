@@ -1,12 +1,14 @@
-##Welcome to the openfaas-POC wiki!
+## Welcome to the openfaas-POC wiki!
 
+For the windows setup please follow the below steps
+(Use git Bash to run all the commands)
 
-#Step 1
+# Step 1
 #Install Arkade
 command: curl -sSL https://get.arkade.dev/ | sh
 
-#step 2 
-#install openfaas using arkade
+# step 2 
+# install openfaas using arkade
 command : arkade install openfaas
 `
 Release "openfaas" does not exist. Installing it now.
@@ -54,3 +56,16 @@ faas-cli store deploy figlet \
 
 ≡ƒÉ│ arkade needs your support: https://github.com/sponsors/alexellis
 `
+
+Step 3:
+* Verify openfaas installation
+command: kubectl -n openfaas get deployments -l "release=openfaas, app=openfaas"
+![image](https://user-images.githubusercontent.com/65301458/226156562-cd39f49e-b777-435b-9526-fbe5b0f061ad.png)
+
+Step 4:
+To retrieve the admin password, run:
+command: echo $(kubectl -n openfaas get secret basic-auth -o jsonpath="{.data.basic-auth-password}" | base64 --decode)
+
+step 5:
+Get the faas-cli
+command: curl -SLsf https://cli.openfaas.com | sh
