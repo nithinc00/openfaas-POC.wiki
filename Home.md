@@ -86,4 +86,10 @@ command : faas-cli up -f ./openfaasjavapoc-fn.yml
 ![image](https://user-images.githubusercontent.com/65301458/226159659-98273bee-fae5-485d-9c8a-4b4d6af29e00.png)
 
 # Output Screen:
-![image](https://user-images.githubusercontent.com/65301458/226159744-a7b31a44-7c90-4f5e-b41a-0bc3a9667f32.png)
+
+1. 
+![image](https://user-images.githubusercontent.com/65301458/226160189-ee180c95-018f-4b46-883e-f5c6118a5983.png)
+
+2.
+![image](https://user-images.githubusercontent.com/65301458/226160280-b0d44a5b-bc1b-4bf5-9ece-192453aeeb23.png)
+
