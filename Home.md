@@ -8,8 +8,8 @@ command: `curl -sSL https://get.arkade.dev/ | sh`
 
 # Step 2 : Install openfaas using arkade
 command : `arkade install openfaas`
-`
-Release "openfaas" does not exist. Installing it now.
+
+`Release "openfaas" does not exist. Installing it now.
 NAME: openfaas
 LAST DEPLOYED: Sun Mar 19 11:22:34 2023
 NAMESPACE: openfaas
@@ -52,8 +52,7 @@ faas-cli store deploy figlet \
  Find out more at:
  https://github.com/openfaas/faas
 
-≡ƒÉ│ arkade needs your support: https://github.com/sponsors/alexellis
-`
+≡ƒÉ│ arkade needs your support: https://github.com/sponsors/alexellis`
 
 # Step 3: Verify openfaas installation
 command: kubectl -n openfaas get deployments -l "release=openfaas, app=openfaas"
