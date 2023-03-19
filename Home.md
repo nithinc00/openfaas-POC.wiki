@@ -4,10 +4,10 @@ For the windows setup please follow the below steps
 (Use git Bash to run all the commands)
 
 # Step 1 : Install Arkade
-command: curl -sSL https://get.arkade.dev/ | sh
+command: `curl -sSL https://get.arkade.dev/ | sh`
 
 # Step 2 : Install openfaas using arkade
-command : arkade install openfaas
+command : `arkade install openfaas`
 `
 Release "openfaas" does not exist. Installing it now.
 NAME: openfaas
