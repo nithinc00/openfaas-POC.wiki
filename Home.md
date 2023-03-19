@@ -9,7 +9,7 @@ command: `curl -sSL https://get.arkade.dev/ | sh`
 # Step 2 : Install openfaas using arkade
 command : `arkade install openfaas`
 
-`Release "openfaas" does not exist. Installing it now.
+Release "openfaas" does not exist. Installing it now.
 NAME: openfaas
 LAST DEPLOYED: Sun Mar 19 11:22:34 2023
 NAMESPACE: openfaas
@@ -18,15 +18,12 @@ REVISION: 1
 TEST SUITE: None
 NOTES:
 To verify that openfaas has started, run:
-
-  kubectl -n openfaas get deployments -l "release=openfaas, app=openfaas"
+kubectl -n openfaas get deployments -l "release=openfaas, app=openfaas"
 
 To retrieve the admin password, run:
+echo $(kubectl -n openfaas get secret basic-auth -o jsonpath="{.data.basic-auth-password}" | base64 --decode)
 
-  echo $(kubectl -n openfaas get secret basic-auth -o jsonpath="{.data.basic-auth-password}" | base64 --decode)
-=======================================================================
-= OpenFaaS has been installed.                                        =
-=======================================================================
+OpenFaaS has been installed.
 
 Get the faas-cli
 curl -SLsf https://cli.openfaas.com | sudo sh
@@ -52,7 +49,7 @@ faas-cli store deploy figlet \
  Find out more at:
  https://github.com/openfaas/faas
 
-≡ƒÉ│ arkade needs your support: https://github.com/sponsors/alexellis`
+≡ƒÉ│ arkade needs your support: https://github.com/sponsors/alexellis
 
 # Step 3: Verify openfaas installation
 command: kubectl -n openfaas get deployments -l "release=openfaas, app=openfaas"
@@ -86,4 +83,7 @@ command : faas-cli up -f ./openfaasjavapoc-fn.yml
 ![image](https://user-images.githubusercontent.com/65301458/226157444-7342f8b4-caf3-49e3-bd4e-4f256423e3e1.png)
 
 # Your OpenFaas UI should look like this after the above step
-![image](https://user-images.githubusercontent.com/65301458/226158168-23615eef-995e-4e42-b3b7-4ada4ee49e82.png)
+![image](https://user-images.githubusercontent.com/65301458/226159659-98273bee-fae5-485d-9c8a-4b4d6af29e00.png)
+
+# Output Screen:
+![image](https://user-images.githubusercontent.com/65301458/226159744-a7b31a44-7c90-4f5e-b41a-0bc3a9667f32.png)
