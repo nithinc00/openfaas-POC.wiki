@@ -69,3 +69,17 @@ command: echo $(kubectl -n openfaas get secret basic-auth -o jsonpath="{.data.ba
 step 5:
 Get the faas-cli
 command: curl -SLsf https://cli.openfaas.com | sh
+![image](https://user-images.githubusercontent.com/65301458/226156918-6d0c8a10-8cb7-45cc-a0a9-0900069dad07.png)
+
+
+# step 6 : Forward the gateway to your machine
+kubectl rollout status -n openfaas deploy/gateway
+kubectl port-forward -n openfaas svc/gateway 8080:8080 &
+
+# Step 7:
+# List of OpenFaas tepmplates in the store
+faas-cli template store list
+ 
+# Step 8:
+#Create a new function with lang type Java11
+faas-cli new openfaasjavapoc-fn --lang java11
